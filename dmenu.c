@@ -783,7 +783,7 @@ paste(void)
 static void
 readstdin(void)
 {
-	char buf[sizeof text], *p;
+	char buf[65536], *p;
 	size_t i, imax = 0, size = 0;
 	unsigned int tmpmax = 0;
 
